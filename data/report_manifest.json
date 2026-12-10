@@ -4,7 +4,7 @@
     "2026-11"
   ],
   "current_file": "data/current_month/current_cycle.csv",
-  "generated_at": "2026-12-09 05:48:46 IST",
+  "generated_at": "2026-12-10 10:04:42 IST",
   "adr_method": "Cash-market equity OHLC; rolling 14 trading sessions; prior-month sessions used as warm-up.",
   "backtesting": false
 }
