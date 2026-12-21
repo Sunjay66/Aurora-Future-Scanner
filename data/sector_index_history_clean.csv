@@ -1,15 +1,4 @@
 Index_Name,Trade_Date,Closing_Index_Value
-Nifty 50,2026-06-29,23946.25
-Nifty Auto,2026-06-29,26417.6
-Nifty Consumer Durables,2026-06-29,36026.55
-Nifty Energy,2026-06-29,39718.0
-Nifty FMCG,2026-06-29,49127.65
-Nifty Financial Services,2026-06-29,26598.35
-Nifty IT,2026-06-29,27038.5
-Nifty Metal,2026-06-29,12545.0
-Nifty Oil & Gas,2026-06-29,11012.05
-Nifty Pharma,2026-06-29,25227.9
-Nifty Realty,2026-06-29,818.85
 Nifty 50,2026-06-30,23865.75
 Nifty Auto,2026-06-30,26479.8
 Nifty Consumer Durables,2026-06-30,36442.85
@@ -1319,3 +1308,14 @@ Nifty Metal,2026-12-18,11638.2
 Nifty Oil & Gas,2026-12-18,11029.2
 Nifty Pharma,2026-12-18,31693.9
 Nifty Realty,2026-12-18,929.7
+Nifty 50,2026-12-21,25562.55
+Nifty Auto,2026-12-21,28242.4
+Nifty Consumer Durables,2026-12-21,37706.95
+Nifty Energy,2026-12-21,36309.1
+Nifty FMCG,2026-12-21,48556.65
+Nifty Financial Services,2026-12-21,28439.7
+Nifty IT,2026-12-21,32741.8
+Nifty Metal,2026-12-21,11450.3
+Nifty Oil & Gas,2026-12-21,10957.1
+Nifty Pharma,2026-12-21,31227.5
+Nifty Realty,2026-12-21,929.05
