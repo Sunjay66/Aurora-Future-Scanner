@@ -3,7 +3,7 @@
   "version": "1.1",
   "universe": "Nifty 200",
   "market_date": "2026-12-18",
-  "generated_at_ist": "2026-12-18T23:58:16.117268+05:30",
+  "generated_at_ist": "2026-12-22T03:22:34.743045+05:30",
   "stocks_in_universe": 200,
   "stocks_scanned": 192,
   "failed_symbols": [
@@ -114,9 +114,9 @@
   ],
   "lifecycle_summary": {
     "open_position_models": 22,
-    "macd_exit_models": 1411,
-    "hard_stop_exit_models": 2896,
-    "closed_trade_models": 5496
+    "macd_exit_models": 1412,
+    "hard_stop_exit_models": 2895,
+    "closed_trade_models": 5494
   },
   "open_positions": [
     {
@@ -4572,7 +4572,7 @@
       "target_3r": 289.11,
       "quantity": 789,
       "capital_required": 199903.25,
-      "planned_risk": 9402.32,
+      "planned_risk": 9402.31,
       "latest_market_date": "2026-12-18",
       "latest_close": 229.78,
       "unrealised_return_pct": -9.31,
@@ -5905,7 +5905,7 @@
       "target_3r": 337.42,
       "quantity": 653,
       "capital_required": 199948.61,
-      "planned_risk": 6796.55,
+      "planned_risk": 6796.56,
       "latest_market_date": "2026-12-18",
       "latest_close": 286.5,
       "unrealised_return_pct": -6.43,
@@ -7550,7 +7550,7 @@
       "target_3r": 362.34,
       "quantity": 632,
       "capital_required": 199739.87,
-      "planned_risk": 9752.52,
+      "planned_risk": 9752.53,
       "latest_market_date": "2026-12-18",
       "latest_close": 304.05,
       "unrealised_return_pct": -3.8,
