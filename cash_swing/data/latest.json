@@ -3,15 +3,14 @@
   "version": "1.1",
   "universe": "Nifty 200",
   "market_date": "2026-12-24",
-  "generated_at_ist": "2026-12-26T00:59:27.461741+05:30",
+  "generated_at_ist": "2026-12-29T05:03:32.295812+05:30",
   "stocks_in_universe": 200,
-  "stocks_scanned": 191,
+  "stocks_scanned": 192,
   "failed_symbols": [
     "GROWW",
     "ICICIAMC",
     "LENSKART",
     "LGEINDIA",
-    "LODHA",
     "MEESHO",
     "TATACAP",
     "TMCV",
@@ -69,9 +68,9 @@
   ],
   "lifecycle_summary": {
     "open_position_models": 13,
-    "macd_exit_models": 1420,
-    "hard_stop_exit_models": 2886,
-    "closed_trade_models": 5479
+    "macd_exit_models": 1415,
+    "hard_stop_exit_models": 2903,
+    "closed_trade_models": 5493
   },
   "open_positions": [
     {
@@ -5178,7 +5177,7 @@
       "target_3r": 337.42,
       "quantity": 653,
       "capital_required": 199948.61,
-      "planned_risk": 6796.55,
+      "planned_risk": 6796.56,
       "latest_market_date": "2026-12-24",
       "latest_close": 279.85,
       "unrealised_return_pct": -8.61,
