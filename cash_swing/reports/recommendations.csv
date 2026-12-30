@@ -1,3 +1,1 @@
-symbol,company,signal_date,reference_close,entry_price_status,stop_model,atr14,hv60_annualised_pct,hv60_daily_rupee_move,stop_loss_provisional,target_2r_provisional,target_3r_provisional,quantity_provisional,capital_required_provisional,historical_sample_trades_atr_2r,historical_atr_stop_hit_pct,historical_macd_exit_pct,historical_atr_2r_achieved_pct,historical_atr_average_realised_r,historical_3r_stock_specific,historical_hv60_stock_specific
-VMM,Vishal Mega Mart Ltd.,2026-12-28,85.55,Provisional; next session actual open required,1.25 ATR14,3.47,40.13,2.16,81.21,94.24,98.58,2302,196936.11,,,,,,Not established,Not established
-VMM,Vishal Mega Mart Ltd.,2026-12-28,85.55,Provisional; next session actual open required,2 x HV60 daily rupee move,3.47,40.13,2.16,81.22,94.2,98.53,2311,197706.06,,,,,,Not established,Not established
+
