@@ -1,1 +1,5 @@
-
+symbol,company,signal_date,reference_close,entry_price_status,stop_model,atr14,hv60_annualised_pct,hv60_daily_rupee_move,stop_loss_provisional,target_2r_provisional,target_3r_provisional,quantity_provisional,capital_required_provisional,historical_sample_trades_atr_2r,historical_atr_stop_hit_pct,historical_macd_exit_pct,historical_atr_2r_achieved_pct,historical_atr_average_realised_r,historical_3r_stock_specific,historical_hv60_stock_specific
+PIIND,PI Industries Ltd.,2026-12-31,1259.9,Provisional; next session actual open required,1.25 ATR14,50.08,57.29,45.47,1197.3,1385.1,1447.7,158,199064.2,,,,,,Not established,Not established
+PIIND,PI Industries Ltd.,2026-12-31,1259.9,Provisional; next session actual open required,2 x HV60 daily rupee move,50.08,57.29,45.47,1168.96,1441.79,1532.73,109,137329.1,,,,,,Not established,Not established
+TATACAP,Tata Capital Ltd.,2026-12-31,343.85,Provisional; next session actual open required,1.25 ATR14,7.38,25.57,5.54,334.62,362.31,371.53,581,199776.85,,,,,,Not established,Not established
+TATACAP,Tata Capital Ltd.,2026-12-31,343.85,Provisional; next session actual open required,2 x HV60 daily rupee move,7.38,25.57,5.54,332.77,366.0,377.08,581,199776.85,,,,,,Not established,Not established
